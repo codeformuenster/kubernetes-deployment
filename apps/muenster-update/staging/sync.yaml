@@ -13,9 +13,9 @@ spec:
   prune: true
   images:
   - name: ghcr.io/codeformuenster/muenster-update/frontend
-    newTag: main-ee8aa83-1796301559 # {"$imagepolicy": "flux-system:muenster-update-frontend-staging:tag"}
+    newTag: main-e984c72-1796312009 # {"$imagepolicy": "flux-system:muenster-update-frontend-staging:tag"}
   - name: ghcr.io/codeformuenster/muenster-update/api
-    newTag: main-ee8aa83-1796301438 # {"$imagepolicy": "flux-system:muenster-update-api-staging:tag"}
+    newTag: main-e984c72-1796311876 # {"$imagepolicy": "flux-system:muenster-update-api-staging:tag"}
   - name: ghcr.io/codeformuenster/muenster-update/api-static
     newTag: main-e984c72-1796311912 # {"$imagepolicy": "flux-system:muenster-update-api-static-staging:tag"}
   commonMetadata:

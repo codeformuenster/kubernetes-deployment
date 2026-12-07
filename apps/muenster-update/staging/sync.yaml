@@ -15,9 +15,9 @@ spec:
   - name: ghcr.io/codeformuenster/muenster-update/frontend
     newTag: main-41bf552-1796638892 # {"$imagepolicy": "flux-system:muenster-update-frontend-staging:tag"}
   - name: ghcr.io/codeformuenster/muenster-update/api
-    newTag: main-41f9536-1796611040 # {"$imagepolicy": "flux-system:muenster-update-api-staging:tag"}
+    newTag: main-41bf552-1796638770 # {"$imagepolicy": "flux-system:muenster-update-api-staging:tag"}
   - name: ghcr.io/codeformuenster/muenster-update/api-static
-    newTag: main-41f9536-1796611076 # {"$imagepolicy": "flux-system:muenster-update-api-static-staging:tag"}
+    newTag: main-41bf552-1796638815 # {"$imagepolicy": "flux-system:muenster-update-api-static-staging:tag"}
   commonMetadata:
     labels:
       app.kubernetes.io/app: muenster-update

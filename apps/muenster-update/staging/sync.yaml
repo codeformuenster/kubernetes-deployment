@@ -13,7 +13,7 @@ spec:
   prune: true
   images:
   - name: ghcr.io/codeformuenster/muenster-update/frontend
-    newTag: main-41bf552-1796638892 # {"$imagepolicy": "flux-system:muenster-update-frontend-staging:tag"}
+    newTag: main-cd2377e-1796639232 # {"$imagepolicy": "flux-system:muenster-update-frontend-staging:tag"}
   - name: ghcr.io/codeformuenster/muenster-update/api
     newTag: main-41bf552-1796638770 # {"$imagepolicy": "flux-system:muenster-update-api-staging:tag"}
   - name: ghcr.io/codeformuenster/muenster-update/api-static

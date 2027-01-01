@@ -13,11 +13,11 @@ spec:
   prune: true
   images:
   - name: ghcr.io/codeformuenster/muenster-update/frontend
-    newTag: main-d598d13-1798438210 # {"$imagepolicy": "flux-system:muenster-update-frontend-staging:tag"}
+    newTag: main-237c520-1798798746 # {"$imagepolicy": "flux-system:muenster-update-frontend-staging:tag"}
   - name: ghcr.io/codeformuenster/muenster-update/api
     newTag: main-237c520-1798798643 # {"$imagepolicy": "flux-system:muenster-update-api-staging:tag"}
   - name: ghcr.io/codeformuenster/muenster-update/api-static
-    newTag: main-d598d13-1798438131 # {"$imagepolicy": "flux-system:muenster-update-api-static-staging:tag"}
+    newTag: main-237c520-1798798671 # {"$imagepolicy": "flux-system:muenster-update-api-static-staging:tag"}
   commonMetadata:
     labels:
       app.kubernetes.io/app: muenster-update
